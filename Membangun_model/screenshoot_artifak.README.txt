@@ -1,0 +1,3 @@
+Ganti file ini dengan screenshoot_artifak.jpg:
+Screenshot halaman detail salah satu run di MLflow UI yang menampilkan artefak
+(model, confusion_matrix.png, feature_importance.png, classification_report.txt, dll).

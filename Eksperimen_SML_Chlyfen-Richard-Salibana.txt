@@ -1,0 +1,6 @@
+Tautan Repository GitHub - Eksperimen_SML_Chlyfen-Richard-Salibana:
+https://github.com/<username-github>/Eksperimen_SML_Chlyfen-Richard-Salibana
+
+(Ganti <username-github> setelah repository ini dibuat & di-push ke GitHub Anda.
+Isi seluruh folder "Eksperimen_SML_Chlyfen-Richard-Salibana" yang sudah disiapkan
+menjadi isi dari repository tersebut.)

@@ -1,0 +1,7 @@
+Tautan Repository GitHub - Workflow-CI:
+https://github.com/<username-github>/Workflow-CI
+
+(Ganti <username-github> setelah repository ini dibuat & di-push ke GitHub Anda.
+Isi seluruh folder "Workflow-CI" yang sudah disiapkan menjadi isi repository tersebut.
+Setelah GitHub Actions berjalan sukses minimal 1x, screenshot hasil run-nya juga
+dapat dilampirkan sebagai bukti tambahan jika diinginkan.)
